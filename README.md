@@ -8,7 +8,7 @@ Plain HTML, CSS and JavaScript. No build step.
     js/main.js      rendering and interactions
     js/chart-data.js  numbers shown in the 3D chart (edit this)
     js/scene.js     3D bar chart (three.js loads from cdnjs)
-    js/extras.js    stats, trend chart, typed SQL
+    js/extras.js    stats and trend chart
     js/space.js     space background shader
     assets/         favicon, résumé, images
 

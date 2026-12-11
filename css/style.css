@@ -60,3 +60,4 @@ figure, .card { background: #16181ce6; }
 #trend polyline { fill: none; stroke: var(--blue); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1.8s ease .3s; }
 .wait:not(.seen) #trend polyline { stroke-dashoffset: 1; }
 pre { overflow-x: auto; min-height: 11rem; margin-top: 1rem; font-size: .85rem; color: #93c5fd; }
+.trend-wrap { max-width: 36rem; }

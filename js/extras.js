@@ -1,4 +1,4 @@
-// Count-up stats, trend line and typed SQL
+// Count-up stats, and trend line
 (() => {
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const once = (node, run) => new IntersectionObserver((es, o) => {
@@ -34,14 +34,4 @@
     `<path d="M10 130H310" stroke="#282b32"/><polyline pathLength="1" points="${pts.join(" ")}"/>` +
     pts.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="4" fill="#3b82f6"/><text x="${x}" y="${y - 10}" text-anchor="middle">${totals[i]}</text><text x="${x}" y="150" text-anchor="middle">${CHART.quarters[i]}</text>`).join("");
 
-  const sql = "SELECT quarter,\n       SUM(revenue) AS total_revenue\nFROM   sales\nGROUP  BY quarter\nORDER  BY quarter;";
-  const code = document.querySelector("#sql");
-  once(code.parentNode, () => {
-    let n = still ? sql.length : 0;
-    const type = () => {
-      code.textContent = sql.slice(0, n);
-      if (n++ < sql.length) setTimeout(type, 25);
-    };
-    type();
-  });
 })();
