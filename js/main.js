@@ -13,7 +13,8 @@ $("#year").textContent = new Date().getFullYear();
 // Projects and filters
 const cards = DATA.projects.map(p => {
   const card = el("a", { className: "card", href: p.link, target: "_blank", rel: "noopener" },
-    el("span", { textContent: p.tag }), el("h3", { textContent: p.title }), el("p", { textContent: p.text }));
+    p.image ? el("img", { src: `assets/projects/${p.image}`, alt: `${p.title} preview`, loading: "lazy" }) : el("div", { className: "banner", textContent: p.tag }),
+    el("span", { textContent: p.tag }), el("h3", { textContent: p.title }), el("p", { textContent: p.text }), el("b", { textContent: "View on GitHub →" }));
   card.dataset.tag = p.tag;
   return card;
 });

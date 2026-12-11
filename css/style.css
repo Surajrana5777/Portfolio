@@ -61,3 +61,8 @@ figure, .card { background: #16181ce6; }
 .wait:not(.seen) #trend polyline { stroke-dashoffset: 1; }
 pre { overflow-x: auto; min-height: 11rem; margin-top: 1rem; font-size: .85rem; color: #93c5fd; }
 .trend-wrap { max-width: 36rem; }
+.card img, .banner { display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #111317; }
+.banner { display: grid; place-items: center; font-size: 1.8rem; font-weight: 800; color: var(--blue); }
+a.card { display: flex; flex-direction: column; align-items: stretch; }
+a.card[hidden] { display: none; }
+a.card b { margin-top: auto; padding-top: 1rem; font-size: .9rem; color: var(--blue); }
