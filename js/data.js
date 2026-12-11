@@ -10,7 +10,7 @@ const DATA = {
     { title: "Marketing campaign study", tag: "Python", text: "Sample: compares channel results using A/B testing.", link: "https://github.com/" }
   ],
   skills: {
-    "Querying": "SQL, MySQL, PostgreSQL",
+    "Querying": "SQL, MySQL",
     "Analysis": "Python, pandas, NumPy, statistics",
     "Visualisation": "Power BI, Tableau, Matplotlib",
     "Spreadsheets": "Excel, pivot tables, Power Query"
