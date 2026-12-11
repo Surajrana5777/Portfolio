@@ -15,10 +15,10 @@ const DATA = {
     "Visualisation": "Power BI, Tableau, Matplotlib",
     "Spreadsheets": "Excel, pivot tables, Power Query"
   },
-  jobs: [
-    { when: "2025 to present", role: "Data Analyst, Company Name", text: "Describe a result you delivered and how you measured it." },
-    { when: "2024 to 2025", role: "Analyst Intern, Company Name", text: "Describe the reports or data cleaning you owned." },
-    { when: "2020 to 2024", role: "Your degree, University Name", text: "Relevant coursework or achievements." }
+  qualifications: [
+    { when: "Year", role: "Your degree, University Name", text: "Relevant subjects such as statistics and databases." },
+    { when: "Year", role: "Data analytics certification, Provider", text: "What it covered, for example SQL, Python and Power BI." },
+    { when: "Year", role: "Class XII, School Name", text: "Stream and result." }
   ],
   links: {
     "Email me": "mailto:you@example.com",

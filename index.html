@@ -14,11 +14,14 @@
 <script src="js/chart-data.js" defer></script>
 <script src="js/main.js" defer></script>
 <script src="js/scene.js" defer></script>
+<script src="js/extras.js" defer></script>
+<script src="js/space.js" defer></script>
 </head>
 <body>
+<canvas id="space" aria-hidden="true"></canvas>
 <header>
   <a class="brand" href="#top" data-bind="name">Your Name</a>
-  <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#analysis">Analysis</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#qualifications">Qualifications</a><a href="#contact">Contact</a></nav>
 </header>
 <main id="top">
   <section class="hero">
@@ -35,9 +38,25 @@
       <p class="hint">Hover or tap a bar for its value. Drag to rotate.</p>
     </figure>
   </section>
+  <section id="stats" class="reveal" aria-label="Portfolio at a glance"></section>
+  <section id="analysis" class="reveal">
+    <h2>How I analyse data</h2>
+    <ol class="steps">
+      <li><h3>Ask</h3><p>Define the business question and the measure of success.</p></li>
+      <li><h3>Collect</h3><p>Pull data with SQL, spreadsheets and exports.</p></li>
+      <li><h3>Clean</h3><p>Handle duplicates, missing values and wrong types.</p></li>
+      <li><h3>Analyse</h3><p>Compare segments, spot trends and test assumptions.</p></li>
+      <li><h3>Visualise</h3><p>Build dashboards that answer the question at a glance.</p></li>
+      <li><h3>Recommend</h3><p>Explain what to do next and why.</p></li>
+    </ol>
+    <div class="grid">
+      <div class="card"><h3>Revenue trend (sample)</h3><svg id="trend" viewBox="0 0 320 160" role="img" aria-label="Total sample revenue rising from Q1 to Q4"></svg></div>
+      <div class="card"><h3>Query behind it</h3><pre><code id="sql"></code></pre></div>
+    </div>
+  </section>
   <section id="projects" class="reveal"><h2>Projects</h2><div id="filters" class="toggle"></div><div id="project-list" class="grid"></div></section>
   <section id="skills" class="reveal"><h2>Skills</h2><dl id="skill-list"></dl></section>
-  <section id="experience" class="reveal"><h2>Experience</h2><ol id="job-list"></ol></section>
+  <section id="qualifications" class="reveal"><h2>Qualifications</h2><ol id="job-list"></ol></section>
   <section id="contact" class="reveal"><h2>Let’s talk about your data</h2><div id="links"></div></section>
 </main>
 <footer>© <span id="year"></span> <span data-bind="name"></span></footer>

@@ -33,7 +33,7 @@ $("#project-list").append(...cards);
 
 // Skills, experience, links
 Object.entries(DATA.skills).forEach(([k, v]) => $("#skill-list").append(el("div", {}, el("dt", { textContent: k }), el("dd", { textContent: v }))));
-DATA.jobs.forEach(j => $("#job-list").append(el("li", {}, el("small", { textContent: j.when }), el("h3", { textContent: j.role }), el("p", { textContent: j.text }))));
+DATA.qualifications.forEach(j => $("#job-list").append(el("li", {}, el("small", { textContent: j.when }), el("h3", { textContent: j.role }), el("p", { textContent: j.text }))));
 Object.entries(DATA.links).forEach(([k, v]) => $("#links").append(el("a", { className: "btn", href: v, textContent: k })));
 
 // Reveal sections on scroll
