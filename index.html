@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Data Analyst</title>
+<meta name="description" content="Data analyst portfolio: projects, skills and experience.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/chart-data.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/scene.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top" data-bind="name">Your Name</a>
+  <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1 data-bind="headline">I turn messy data into clear decisions.</h1>
+      <p data-bind="intro"></p>
+      <a class="btn" href="#projects">View projects</a>
+      <a class="btn ghost" href="#contact">Contact me</a>
+    </div>
+    <figure>
+      <figcaption><strong id="chart-title"></strong><span>Sample data by region and quarter</span></figcaption>
+      <div id="metrics" class="toggle" role="group" aria-label="Metric"></div>
+      <div id="stage"><canvas id="scene" role="img" aria-label="3D bar chart of sample data by region and quarter"></canvas><div id="tip" hidden></div></div>
+      <p class="hint">Hover or tap a bar for its value. Drag to rotate.</p>
+    </figure>
+  </section>
+  <section id="projects" class="reveal"><h2>Projects</h2><div id="filters" class="toggle"></div><div id="project-list" class="grid"></div></section>
+  <section id="skills" class="reveal"><h2>Skills</h2><dl id="skill-list"></dl></section>
+  <section id="experience" class="reveal"><h2>Experience</h2><ol id="job-list"></ol></section>
+  <section id="contact" class="reveal"><h2>Let’s talk about your data</h2><div id="links"></div></section>
+</main>
+<footer>© <span id="year"></span> <span data-bind="name"></span></footer>
+</body>
+</html>
